@@ -1,0 +1,34 @@
+# Python virtual environments
+uavenv/
+viresh/
+venv/
+.venv/
+
+# Node.js dependencies
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+node_modules/
+node_modules
+
+__pycache__/
+cache/
+
+__pycache__/
+*.pyc
+cache/
+node_modules/
+uavenv/
